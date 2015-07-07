@@ -1,4 +1,4 @@
 1. COGNOS basics
-* architecture
-* structure
+   - architecture
+   - structure
 2. Dynamic cubes
